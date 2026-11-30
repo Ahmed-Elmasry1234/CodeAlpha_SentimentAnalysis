@@ -1,0 +1,84 @@
+{
+  "rows_raw": 14640,
+  "rows_modelling": 14255,
+  "train_rows": 11404,
+  "test_rows": 2851,
+  "selected_model": "LinearSVC C=0.1",
+  "cross_validation": {
+    "LogisticRegression C=0.5": {
+      "mean": 0.7552868377323454,
+      "std": 0.01379255633757806
+    },
+    "LogisticRegression C=1.0": {
+      "mean": 0.7573466059906113,
+      "std": 0.013175709895039843
+    },
+    "LogisticRegression C=3.0": {
+      "mean": 0.7593075110419136,
+      "std": 0.01427499885897139
+    },
+    "LinearSVC C=0.1": {
+      "mean": 0.7655344872528294,
+      "std": 0.0130015802062771
+    },
+    "LinearSVC C=0.3": {
+      "mean": 0.7643840768451995,
+      "std": 0.014028778178745843
+    },
+    "LinearSVC C=1.0": {
+      "mean": 0.7513611790396226,
+      "std": 0.01353644392673518
+    },
+    "ComplementNB": {
+      "mean": 0.6699993261695402,
+      "std": 0.016712931120095295
+    }
+  },
+  "test": {
+    "Majority-class baseline": {
+      "accuracy": 0.6359172220273588,
+      "macro_f1": 0.2591480846197827
+    },
+    "VADER lexicon": {
+      "accuracy": 0.545071904594879,
+      "macro_f1": 0.5088477712013169
+    },
+    "TF-IDF + LinearSVC C=0.1": {
+      "accuracy": 0.8172571027709575,
+      "macro_f1": 0.7573456158021376
+    }
+  },
+  "per_class": {
+    "negative": {
+      "precision": 0.8768077129084092,
+      "recall": 0.9029233314947601,
+      "f1-score": 0.8896739130434783,
+      "support": 1813.0
+    },
+    "neutral": {
+      "precision": 0.6726943942133815,
+      "recall": 0.6262626262626263,
+      "f1-score": 0.6486486486486487,
+      "support": 594.0
+    },
+    "positive": {
+      "precision": 0.7447795823665894,
+      "recall": 0.722972972972973,
+      "f1-score": 0.7337142857142858,
+      "support": 444.0
+    },
+    "accuracy": 0.8172571027709575,
+    "macro avg": {
+      "precision": 0.7647605631627933,
+      "recall": 0.7507196435767863,
+      "f1-score": 0.7573456158021376,
+      "support": 2851.0
+    },
+    "weighted avg": {
+      "precision": 0.8137197433309227,
+      "recall": 0.8172571027709575,
+      "f1-score": 0.8151684477384308,
+      "support": 2851.0
+    }
+  }
+}
